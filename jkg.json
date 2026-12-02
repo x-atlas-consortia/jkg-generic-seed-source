@@ -14,7 +14,7 @@
     {"label": "isa", "end": {"properties": {"id": "JKG:C000001"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000000"}}},
     {"label": "isa", "end": {"properties": {"id": "JKG:C000002"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000001"}}},
     {"label": "contains", "end": {"properties": {"id": "JKG:C000003"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000002"}}},
-    {"label": "CODE", "end": {"properties": {"id": "Sandwich"}}, "properties": {"sab": "JKG", "def": "A food item consisting of two slices of bread and a filling", "tty": "PT", "codeid": "JKG:C000001"}, "start": {"properties": {"id": "JKG:C000001"}}}
+    {"label": "CODE", "end": {"properties": {"id": "Sandwich"}}, "properties": {"sab": "JKG", "def": "A food item consisting of two slices of bread and a filling", "tty": "PT", "codeid": "JKG:C000001"}, "start": {"properties": {"id": "JKG:C000001"}}},
     {"label": "CODE", "end": {"properties": {"id": "Cheese Sandwich"}}, "properties": {"sab": "JKG", "def": "A food item consisting of two slices of bread and a cheese filling", "tty": "PT", "codeid": "JKG:C000002"}, "start": {"properties": {"id": "JKG:C000002"}}}
   ]
 }
