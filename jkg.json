@@ -8,7 +8,10 @@
     {"labels": ["Concept"], "properties": {"id": "JKG:C000000", "pref_term": "Concept", "sab": "JKG"}},
     {"labels": ["Sandwich"], "properties": {"id": "JKG:C000001", "pref_term": "Sandwich", "sab":"JKG"}},
     {"labels": ["Cheese Sandwich"], "properties": {"id": "JKG:C000002", "pref_term": "Cheese Sandwich", "sab":"JKG"}},
-    {"labels": ["Cheese"], "properties": {"id": "JKG:C000003", "pref_term": "Cheese", "sab":"JKG"}}
+    {"labels": ["Cheese"], "properties": {"id": "JKG:C000003", "pref_term": "Cheese", "sab":"JKG"}},
+    {"labels": ["Term"], "properties": {"id": "Sandwich"}},
+    {"labels": ["Term"], "properties": {"id": "Cheese Sandwich"}},
+    {"labels": ["Term"], "properties": {"id": "Cheese"}}
   ],
   "rels": [
     {"label": "isa", "end": {"properties": {"id": "JKG:C000001"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000000"}}},
