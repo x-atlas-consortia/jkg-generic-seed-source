@@ -5,19 +5,31 @@
     {"labels": ["Rel_Label"], "properties": {"id": "JKG:CODE", "def": "Contains information on a code in JKG--i.e., a representation of a Concept in a SAB", "rel_label": "CODE", "sab": "JKG"}},
     {"labels": ["Rel_Label"], "properties": {"id": "JKG:isa", "def": "isa", "rel_label": "isa", "sab": "JKG"}},
     {"labels": ["Rel_Label"], "properties": {"id": "JKG:contains", "def": "contains", "rel_label": "contains", "sab": "JKG"}},
-    {"labels": ["Concept"], "properties": {"id": "JKG:C000000", "pref_term": "Concept", "sab": "JKG"}},
-    {"labels": ["Sandwich"], "properties": {"id": "JKG:C000001", "pref_term": "Sandwich", "sab":"JKG"}},
-    {"labels": ["Cheese Sandwich"], "properties": {"id": "JKG:C000002", "pref_term": "Cheese Sandwich", "sab":"JKG"}},
-    {"labels": ["Cheese"], "properties": {"id": "JKG:C000003", "pref_term": "Cheese", "sab":"JKG"}},
+    {"labels": ["Rel_Label"], "properties": {"id": "JKG:has_preparation_method", "def": "has preparation method", "rel_label": "has_preparation_method", "sab": "JKG"}},
+    {"labels": ["Concept","Sandwich"], "properties": {"id": "JKG:C000000", "pref_term": "Sandwich", "sab": "JKG"}},
+    {"labels": ["Concept"], "properties": {"id": "JKG:C000002", "pref_term": "Cheese Sandwich", "sab":"JKG"}},
+    {"labels": ["Concept"], "properties": {"id": "JKG:C000003", "pref_term": "Cheese", "sab":"JKG"}},
+    {"labels": ["Concept"], "properties": {"id": "JKG:C000004", "pref_term": "preparation method", "sab":"JKG"}},
+    {"labels": ["Concept"], "properties": {"id": "JKG:C000005", "pref_term": "grilling", "sab":"JKG"}},
+    {"labels": ["Concept"], "properties": {"id": "JKG:C000006", "pref_term": "Grilled Cheese Sandwich", "sab":"JKG"}},
     {"labels": ["Term"], "properties": {"id": "Sandwich"}},
     {"labels": ["Term"], "properties": {"id": "Cheese Sandwich"}},
-    {"labels": ["Term"], "properties": {"id": "Cheese"}}
+    {"labels": ["Term"], "properties": {"id": "Grilled Cheese Sandwich"}},
+    {"labels": ["Term"], "properties": {"id": "Cheese"}},
+    {"labels": ["Term"], "properties": {"id": "curd"}},
+    {"labels": ["Term"], "properties": {"id": "preparation method"}}
+    {"labels": ["Term"], "properties": {"id": "grilling"}}
   ],
   "rels": [
-    {"label": "isa", "end": {"properties": {"id": "JKG:C000001"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000000"}}},
-    {"label": "isa", "end": {"properties": {"id": "JKG:C000002"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000001"}}},
+    {"label": "isa", "end": {"properties": {"id": "JKG:C000000"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000002"}}},
+    {"label": "isa", "end": {"properties": {"id": "JKG:C000004"}}, "properties": {"sab": "JKG",}, "start": {"properties": {"id": "JKG:C000005"}}},
     {"label": "contains", "end": {"properties": {"id": "JKG:C000003"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000002"}}},
-    {"label": "CODE", "end": {"properties": {"id": "Sandwich"}}, "properties": {"sab": "JKG", "def": "A food item consisting of two slices of bread and a filling", "tty": "PT", "codeid": "JKG:C000001"}, "start": {"properties": {"id": "JKG:C000001"}}},
-    {"label": "CODE", "end": {"properties": {"id": "Cheese Sandwich"}}, "properties": {"sab": "JKG", "def": "A food item consisting of two slices of bread and a cheese filling", "tty": "PT", "codeid": "JKG:C000002"}, "start": {"properties": {"id": "JKG:C000002"}}}
+    {"label": "has_preparation_method", "end": {"properties": {"id": "JKG:C000005"}}, "properties": {"sab": "JKG", "attribute": "evidence_class", "value": 100, "valuestr": "1.0", "lowerbound": 0, "upperbound": 100, "unit": "%"}, "start": {"properties": {"id": "JKG:C000002"}}},
+    {"label": "CODE", "end": {"properties": {"id": "Sandwich"}}, "properties": {"sab": "JKG", "def": "A food consisting of two slices of bread and a filling", "tty": "PT", "codeid": "JKG:C000001"}, "start": {"properties": {"id": "JKG:C000000"}}},
+    {"label": "CODE", "end": {"properties": {"id": "Cheese Sandwich"}}, "properties": {"sab": "JKG", "def": "A food consisting of two slices of bread and a cheese filling", "tty": "PT", "codeid": "JKG:C000002"}, "start": {"properties": {"id": "JKG:C000002"}}},
+    {"label": "CODE", "end": {"properties": {"id": "Cheese"}}, "properties": {"sab": "JKG", "def": "A type of dairy product produced in a range of flavors, textures, and forms by curdling of milk, usually from cows, goats or sheep, and sometimes of water buffalo.", "tty": "PT", "codeid": "JKG:C000003"}, "start": {"properties": {"id": "JKG:C000003"}}},
+    {"label": "CODE", "end": {"properties": {"id": "curd"}}, "properties": {"sab": "JKG", "def": "curd", "tty": "SY", "codeid": "JKG:C000003"}, "start": {"properties": {"id": "JKG:C000003"}}},
+    {"label": "CODE", "end": {"properties": {"id": "preparation method"}}, "properties": {"sab": "JKG", "def": "preparation method", "tty": "PT", "codeid": "JKG:C000004"}, "start": {"properties": {"id": "JKG:C000004"}}}
+    {"label": "CODE", "end": {"properties": {"id": "grilling"}}, "properties": {"sab": "JKG", "def": "grilling", "tty": "PT", "codeid": "JKG:C000005"}, "start": {"properties": {"id": "JKG:C000005"}}}
   ]
 }
