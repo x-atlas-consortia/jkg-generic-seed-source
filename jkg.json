@@ -1,7 +1,7 @@
 {
   "nodes":[
     {"labels": ["Source"], "properties": {"id": "JKG:JKG", "name": "JSON Knowledge Graph", "description": "JSON specification for working with general knowledge graphs--specifically, property graphs.", "sab": "JKG", "source_version": "1.0", "srl": "", "ttyl": []}},
-    {"labels": ["Node_Label"], "properties": {"id": "UBKG:C000000", "def": "An abstract concept.", "node_label": "Concept", "sab": "JKG"}},
+    {"labels": ["Node_Label"], "properties": {"id": "JKG:C000007", "def": "An abstract concept.", "node_label": "Concept", "sab": "JKG"}},
     {"labels": ["Rel_Label"], "properties": {"id": "JKG:CODE", "def": "Contains information on a code in JKG--i.e., a representation of a Concept in a SAB", "rel_label": "CODE", "sab": "JKG"}},
     {"labels": ["Rel_Label"], "properties": {"id": "JKG:isa", "def": "isa", "rel_label": "isa", "sab": "JKG"}},
     {"labels": ["Rel_Label"], "properties": {"id": "JKG:contains", "def": "contains", "rel_label": "contains", "sab": "JKG"}},
